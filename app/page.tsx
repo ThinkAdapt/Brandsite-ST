@@ -249,10 +249,10 @@ export default function StageReadyPage() {
         onButtonClick={openContactModal}
       />
 
-      <BrandsSection
+      {/* <BrandsSection
         title={mockData.brands.title}
         items={mockData.brands.items}
-      />
+      /> */}
 
       <FeaturesSection
         title={mockData.features.title}
