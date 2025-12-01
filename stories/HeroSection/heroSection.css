@@ -1,0 +1,138 @@
+.hero-section {
+  padding: 4rem 0;
+  display: flex;
+  align-items: center;
+}
+
+.hero-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: center;
+}
+
+.hero-text {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.hero-title {
+  color: var(--Neutral-900, #0F0F0F);
+  margin: 0;
+}
+
+.hero-title-desktop {
+  display: block;
+}
+
+.hero-title-mobile {
+  display: none;
+}
+
+.hero-description {
+  color: var(--neutral-700);
+  font-family: "DM Sans";
+  font-style: normal;
+  font-weight: 400;
+  letter-spacing: -0.1px;
+  margin: 0;
+}
+
+.hero-description-desktop {
+  display: block;
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.hero-description-mobile {
+  display: none;
+  font-size: 14px;
+  line-height: 20px;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.hero-image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  overflow: hidden;
+}
+
+
+.image-placeholder {
+  width: 100%;
+  height: auto;
+  max-width: 592px;
+  aspect-ratio: 1;
+  background: #E5E5E5;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.image-placeholder::after {
+  content: "";
+}
+
+.hero-image-content {
+  width: 100%;
+  height: auto;
+  max-width: 592px;
+  border-radius: 12px;
+  object-fit: contain;
+}
+
+@media (max-width: 1023px) {
+  .hero-section {
+    padding: 1.75rem 0;
+  }
+  
+  .hero-content {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+  
+  .hero-image {
+    order: -1;
+  }
+  
+  .hero-title-desktop {
+    display: none;
+  }
+  
+  .hero-title-mobile {
+    display: block;
+  }
+  
+  .hero-description-desktop {
+    display: none;
+  }
+  
+  .hero-description-mobile {
+    display: block;
+  }
+  
+  .hero-buttons {
+    gap: 1rem;
+    margin-top: 0.5rem;
+  }
+  
+  .image-placeholder {
+    width: 100%;
+    height: auto;
+  }
+  
+  .hero-image-content {
+    width: 100%;
+    height: auto;
+  }
+} 

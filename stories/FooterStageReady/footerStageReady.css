@@ -1,0 +1,287 @@
+/* FooterStageReady Section */
+.footer-stageready-section {
+  background-color: var(--navy-900, #000135);
+  padding: 5rem 0 0;
+}
+
+.footer-stageready-container {
+  display: flex;
+  flex-direction: column;
+}
+
+/* FooterStageReady Top - Message and Contact Button */
+.footer-stageready-top {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 2rem;
+}
+
+.footer-stageready-message {
+  color: #FFFFFF !important;
+  margin: 0;
+  max-width: 50rem;
+}
+
+.footer-stageready-message-desktop {
+  display: block;
+}
+
+.footer-stageready-message-mobile {
+  display: none;
+}
+
+.footer-stageready-contact-button {
+  margin-top: 0;
+}
+
+/* FooterStageReady Middle - Logo and Social Icons */
+.footer-stageready-middle {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 6.25rem;
+  margin-bottom: 0.5rem;
+}
+
+.footer-stageready-logo-text {
+  color: #FFFFFF;
+  font-family: "DM Sans";
+  font-size: 2rem;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 2.5rem;
+  letter-spacing: -0.03125rem;
+  margin: 0;
+}
+
+.footer-stageready-logo-icon {
+  color: #FFFFFF;
+}
+
+.footer-stageready-logo-icon path {
+  fill: #FFFFFF !important;
+}
+
+.footer-stageready-mobile-logo {
+  display: none;
+}
+
+.footer-stageready-social {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+/* Social Media Button Styles */
+.footer-stageready-social .social-button {
+  transition: transform 0.2s ease !important;
+  background-color: transparent !important;
+  border: none !important;
+  color: var(--navy-50) !important;
+}
+
+.footer-stageready-social .social-button:hover {
+  transform: translateY(-0.125rem);
+  background-color: transparent !important;
+}
+
+.footer-stageready-social .social-button:focus,
+.footer-stageready-social .social-button:active {
+  background-color: transparent !important;
+  border: none !important;
+}
+
+/* SVG icons styling */
+.footer-stageready-social .social-button svg,
+.footer-stageready-social .social-button svg path,
+.footer-stageready-social .social-button svg g {
+  fill: var(--navy-50) !important;
+  width: 2rem !important;
+  height: 2rem !important;
+}
+
+.footer-stageready-social .social-button:hover svg,
+.footer-stageready-social .social-button:hover svg path,
+.footer-stageready-social .social-button:hover svg g {
+  fill: var(--navy-100) !important;
+}
+
+/* FooterStageReady Divider */
+.footer-stageready-divider {
+  width: 100%;
+  height: 0.0625rem;
+  background-color: var(--neutral-dark-100, #B9B9B9);
+}
+
+/* FooterStageReady Bottom - Copyright and Legal Links */
+.footer-stageready-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 0.5rem;
+}
+
+.footer-stageready-copyright-text {
+  color: var(--neutral-light-500);
+  font-family: "DM Sans";
+  font-size: 0.875rem;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 1.25rem;
+  letter-spacing: -0.00625rem;
+  margin: 0;
+}
+
+.footer-stageready-legal-links {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+}
+
+.footer-stageready-brand {
+  width: 100%;
+  text-align: center;
+  margin-top: 3rem;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+.footer-stageready-legal-button {
+  background-color: transparent !important;
+  color: rgba(255, 255, 255, 0.7) !important;
+  border: none !important;
+  text-decoration: none !important;
+  font-size: 0.875rem !important;
+  padding: 0 !important;
+}
+
+.footer-stageready-legal-button:hover {
+  background-color: transparent !important;
+  color: #FFFFFF !important;
+}
+
+/* Medium screens and up - Larger container */
+@media (min-width: 768px) {
+  .footer-stageready-brand {
+    width: 100vw;
+    position: relative;
+    left: 50%;
+    right: 50%;
+    margin-left: -50vw;
+    margin-right: -50vw;
+  }
+  
+  .footer-stageready-brand-svg {
+    max-width: 77.5rem;
+    margin: 0 auto;
+  }
+}
+
+.footer-stageready-brand-svg {
+  width: 100% !important;
+  height: auto !important;
+  max-width: 110rem;
+  color: #FFFFFF;
+  aspect-ratio: 1440 / 194;
+}
+
+.footer-stageready-brand-svg path,
+.footer-stageready-brand-svg g,
+.footer-stageready-brand-svg * {
+  fill: #FFFFFF !important;
+  color: #FFFFFF !important;
+}
+
+/* Mobile FooterStageReady */
+@media (max-width: 1023px) {
+  .footer-stageready-section {
+    padding: 5rem 0 0 0;
+  }
+
+  .footer-stageready-top {
+    gap: 1.5rem;
+  }
+
+  .footer-stageready-message {
+    max-width: 100%;
+  }
+
+  .footer-stageready-message-desktop {
+    display: none;
+  }
+
+  .footer-stageready-message-mobile {
+    display: block;
+    color: #FFFFFF !important;
+    margin: 0;
+    max-width: 50rem;
+  }
+  
+  .footer-stageready-middle {
+    margin-top: 5.5rem;
+    flex-direction: column;
+    gap: 2rem;
+    text-align: center;
+  }
+  
+  .footer-stageready-logo {
+    display: none;
+  }
+  
+  .footer-stageready-social {
+    justify-content: center;
+    gap: 1.5rem;
+  }
+  
+  .footer-stageready-mobile-logo {
+    display: flex;
+    justify-content: center;
+    margin: 0.5rem 0 0 0;
+    padding: 0.375rem;
+  }
+  
+  .footer-stageready-mobile-heading {
+    color: #FFFFFF !important;
+  }
+  
+  .footer-stageready-bottom {
+    flex-direction: column;
+    gap: 0;
+    text-align: center;
+  }
+  
+  .footer-stageready-copyright {
+    order: 2;
+    padding: 0.5rem 0 0.5rem 0;
+  }
+  
+  .footer-stageready-legal-links {
+    flex-direction: column;
+    gap: 1rem;
+    order: 1;
+  }
+  
+  .footer-stageready-legal-button {
+    justify-content: center !important;
+    padding: 0.375rem 0 !important;
+  }
+  
+  .footer-stageready-brand {
+    width: 100vw;
+    position: relative;
+    left: 50%;
+    right: 50%;
+    margin-left: -50vw;
+    margin-right: -50vw;
+    margin-top: 2rem;
+  }
+  
+  .footer-stageready-brand-svg {
+    width: 100%;
+    height: auto;
+  }
+} 

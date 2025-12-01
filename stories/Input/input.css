@@ -1,0 +1,227 @@
+/* General Input Container */
+.input-container {
+    position: relative;
+    width: 100%;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    height: auto;
+  }
+  
+  /* Input Box */
+  .input-box {
+    position: relative;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    font-family: var(--font-primary), sans-serif;
+    height: 3.25rem;
+  }
+  
+  /* Floating Label */
+  .floating-label {
+    position: absolute;
+    left: 0.875rem;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 16px;
+    color: var(--neutral-400);
+    transition: all 0.2s ease-in-out;
+    pointer-events: none;
+  }
+  
+  /* Floating Label */
+  .input-box input:focus ~ .floating-label,
+  .input-box input:not(:placeholder-shown) ~ .floating-label,
+  .input-container.active .floating-label {
+    top: 0.75rem;
+    font-size: 12px;
+    color: var(--navy-600);
+  }
+  
+  /* General Input Style */
+  .input-field {
+    width: 100%;
+    border-radius: 12px;
+    border: solid 1px var(--periwinkle-200);
+    font-size: 16px;
+    padding: 1rem;
+    transition: all 0.2s ease-in-out;
+    outline: none;
+  }
+  
+  .input-container.has-value .input-field {
+    padding-top: 1.5rem;
+    padding-bottom: 0.5rem;
+  }
+  
+  /* Adjust padding when icons are present */
+  .input-field.has-left-icon {
+    padding-left: 40px;
+  }
+  
+  .input-field.has-right-icon {
+    padding-right: 40px;
+  }
+  
+  /* Input focus state */
+  .input-field:focus {
+    padding-top: 1.5rem;
+    padding-bottom: 0.5rem;
+    border-color: var(--navy-500);
+    background-color: var(--navy-50);
+    color: var(--navy-900);
+  }
+  
+  /* Input Icons */
+  .input-icon {
+    position: absolute;
+    width: 18px;
+    height: 18px;
+    object-fit: contain;
+    pointer-events: none;
+  }
+  
+  /* Left Icon */
+  .input-icon.left {
+    left: 12px;
+    height: 24px;
+    width: 24px;
+  }
+  
+  .label-with-icon {
+    padding-left: 28px;
+  }
+  
+  /* Right Icon */
+  .input-icon.right {
+    right: 12px;
+    height: 24px;
+    width: 24px;
+  }
+  
+  /* **STYLES BASED ON STATES** */
+  
+  /* Default */
+  .input-container .input-field {
+    border-color: var(--periwinkle-200);
+    background-color: var(--neutral-10);
+    color: var(--neutral-300);
+  }
+  
+  /* Hover */
+  .input-container.hover .input-field:hover {
+    border-color: var(--periwinkle-300);
+    background-color: var(--navy-50);
+  }
+  
+  /* Focus */
+  .input-container.focused .input-field:focus {
+    border-color: var(--navy-500);
+    background-color: var(--navy-50);
+  }
+  
+  /* Active */
+  .input-container.active .input-field {
+    border-color: var(--navy-500);
+    background-color: var(--navy-50);
+  }
+  
+  .input-container.active .floating-label {
+    color: var(--neutral-400);
+  }
+  
+  /* Read-Only */
+  .input-container.readOnly .input-field {
+    background-color: var(--neutral-10);
+    border-color: var(--neutral-200);
+    color: var(--neutral-500);
+    cursor: default;
+  }
+  
+  /* Disabled */
+  .input-container.disabled .input-field {
+    border-color: var(--neutral-200);
+    background-color: var(--neutral-10);
+    color: var(--neutral-200);
+    cursor: not-allowed;
+  }
+  
+  /* Error */
+  .input-container.error .input-field {
+    border-color: var(--red-400);
+    background-color: var(--primary-10);
+    color: var(--red-500);
+  }
+  
+  .input-container.error .floating-label {
+    color: var(--red-500);
+  }
+  
+  /* Warning */
+  .input-container.warning .input-field {
+    border-color: var(--yellow-400);
+    background-color: var(--yellow-50);
+    color: var(--yellow-500);
+  }
+  
+  /* Success */
+  .input-container.success .input-field {
+    border-color: var(--green-500);
+    background-color: var(--green-50);
+    color: var(--green-500);
+  }
+  
+  /* Generic */
+  .input-container.generic .input-field {
+    border-color: var(--navy-500);
+    background-color: var(--navy-50);
+  }
+  
+  /* Wrapper for Input + Messages */
+  .input-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    width: 100%;
+  }
+  
+  /* General Hint Message Container */
+  .input-message {
+    font-size: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    transition: all 0.3s ease-in-out;
+    max-height: fit-content;
+    overflow: hidden;
+    color: var(--neutral-300);
+    font-family: var(--font-primary), sans-serif;
+  }
+  
+  /* Individual message item */
+  .input-message-item {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    height: fit-content;
+    margin-top: 8px;
+  }
+  
+  /* Hint icon (placed next to each message) */
+  .input-message-icon {
+    width: 14px;
+    height: 14px;
+    object-fit: contain;
+  }
+  
+  /* Single Message */
+  .input-message-text {
+    display: block;
+    font-size: 13px;
+    line-height: 1.2;
+    height: fit-content;
+    margin: 0;
+    padding: 0;
+  }

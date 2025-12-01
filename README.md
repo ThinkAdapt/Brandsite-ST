@@ -1,36 +1,107 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Stage Ready
 
-## Getting Started
+Next.js, Storybook ve Tailwind CSS ile kurulmuş modern bir web geliştirme projesi.
 
-First, run the development server:
+## 🚀 Özellikler
+
+- **Next.js 16** - React tabanlı full-stack framework
+- **TypeScript** - Tip güvenliği için
+- **Tailwind CSS** - Utility-first CSS framework
+- **Storybook** - Component geliştirme ve dokümantasyon aracı
+- **ESLint** - Kod kalitesi için
+
+## 📦 Kurulum
+
+Projeyi klonladıktan sonra bağımlılıkları yükleyin:
+
+```bash
+npm install
+```
+
+## 🛠️ Geliştirme
+
+### Next.js Development Server
+
+Geliştirme sunucusunu başlatmak için:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Tarayıcınızda [http://localhost:3000](http://localhost:3000) adresini açın.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Storybook
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Component'leri görselleştirmek ve test etmek için Storybook'u başlatın:
 
-## Learn More
+```bash
+npm run storybook
+```
 
-To learn more about Next.js, take a look at the following resources:
+Storybook [http://localhost:6006](http://localhost:6006) adresinde açılacaktır.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### Storybook Build
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Production için Storybook build'i oluşturmak için:
 
-## Deploy on Vercel
+```bash
+npm run build-storybook
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 📁 Proje Yapısı
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```
+stage-ready/
+├── app/                 # Next.js app directory
+│   ├── globals.css     # Global CSS ve Tailwind import
+│   ├── layout.tsx      # Root layout
+│   └── page.tsx        # Ana sayfa
+├── components/         # React component'leri
+│   ├── Button.tsx      # Button component
+│   ├── Button.stories.ts
+│   ├── Card.tsx        # Card component
+│   └── Card.stories.ts
+├── stories/            # Storybook örnek story'leri
+├── .storybook/         # Storybook yapılandırması
+│   ├── main.ts        # Storybook ana yapılandırması
+│   └── preview.ts     # Storybook preview yapılandırması
+└── public/            # Statik dosyalar
+```
+
+## 🎨 Component Geliştirme
+
+Yeni bir component oluştururken:
+
+1. `components/` klasörüne component dosyanızı ekleyin
+2. Aynı klasöre `.stories.ts` dosyası ekleyin
+3. Storybook otomatik olarak yeni story'leri algılayacaktır
+
+Örnek component'ler:
+- **Button** - Farklı varyant ve boyutlarda buton component'i
+- **Card** - Esnek kart component'i
+
+## 📚 Öğrenme Kaynakları
+
+- [Next.js Dokümantasyonu](https://nextjs.org/docs)
+- [Storybook Dokümantasyonu](https://storybook.js.org/docs)
+- [Tailwind CSS Dokümantasyonu](https://tailwindcss.com/docs)
+
+## 🚢 Deployment
+
+### Vercel
+
+En kolay deployment yöntemi [Vercel Platform](https://vercel.com/new) kullanmaktır.
+
+### Storybook Deployment
+
+Storybook'u statik bir site olarak deploy edebilirsiniz:
+
+```bash
+npm run build-storybook
+```
+
+Build edilen dosyalar `storybook-static/` klasöründe olacaktır.
+
+## 📝 Lisans
+
+Bu proje özel bir projedir.

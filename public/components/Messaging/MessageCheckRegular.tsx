@@ -1,0 +1,28 @@
+import * as React from "react";
+import type { SVGProps } from "react";
+interface SVGRProps {
+  title?: string;
+  titleId?: string;
+}
+const SvgMessageCheckRegular = ({
+  title,
+  titleId,
+  ...props
+}: SVGProps<SVGSVGElement> & SVGRProps) => (
+  <svg
+    xmlns="http://www.w3.org/2000/svg"
+    width="1em"
+    height="1em"
+    fill="none"
+    viewBox="0 0 24 24"
+    aria-labelledby={titleId}
+    {...props}
+  >
+    {title ? <title id={titleId}>{title}</title> : null}
+    <path
+      fill="currentColor"
+      d="M3 21.75a.75.75 0 0 1-.75-.75V6c0-2.418 1.332-3.75 3.75-3.75h12c2.418 0 3.75 1.332 3.75 3.75v5a.75.75 0 0 1-1.5 0V6c0-1.577-.673-2.25-2.25-2.25H6c-1.577 0-2.25.673-2.25 2.25v13.189l1.72-1.72a.75.75 0 0 1 .53-.22h6a.75.75 0 0 1 0 1.5H6.311l-2.78 2.78A.75.75 0 0 1 3 21.75m15.197-3.22 3.333-3.333a.75.75 0 1 0-1.061-1.061l-2.803 2.803-1.137-1.136a.75.75 0 0 0-1.061 1.061l1.667 1.667a.75.75 0 0 0 1.062-.001"
+    />
+  </svg>
+);
+export default SvgMessageCheckRegular;

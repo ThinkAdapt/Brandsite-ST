@@ -1,0 +1,194 @@
+.typography-text,
+.typography-heading {
+  font-family: var(--font-primary), sans-serif;
+  margin: 0;
+}
+
+.heading-display-1 {
+  font-size: 3.5rem;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 4.5rem;
+  letter-spacing: -1.5px;
+}
+
+.heading-display-2 {
+  font-size: 3rem;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 4rem;
+  letter-spacing: -1.5px;
+}
+
+.heading-headline-1 {
+  font-size: 2rem;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 2.5rem;
+  letter-spacing: -1.25px;
+}
+
+.heading-headline-2 {
+  font-size: 1.75rem;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 2.25rem;
+  letter-spacing: -1px;
+}
+
+.heading-headline-3 {
+  font-size: 1.5rem;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 2rem;
+  letter-spacing: -1px;
+}
+
+.text-body-1 {
+  font-size: 1rem;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 1.5rem;
+  letter-spacing: -0.1px;
+}
+
+.text-body-2 {
+  font-size: 0.875rem;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 1.25rem;
+}
+
+.text-body-3 {
+  font-size: 0.8125rem;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 1.25rem;
+}
+
+.text-label-1 {
+  font-size: 1rem;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 1.5rem;
+  letter-spacing: 0.15px;
+}
+
+.text-label-2 {
+  font-size: 0.875rem;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 1.25rem;
+  letter-spacing: 0.1px;
+}
+
+.text-label-3 {
+  font-size: 0.875rem;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 1.25rem;
+  letter-spacing: 0.1px;
+}
+
+.text-label-4 {
+  font-size: 0.8125rem;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 1rem;
+}
+
+.text-label-5 {
+  font-size: 0.75rem;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 1rem;
+}
+
+.text-title-1 {
+  font-size: 1.5rem;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 2rem;
+  letter-spacing: -1px;
+}
+
+.text-title-2 {
+  font-size: 1.25rem;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 1.75rem;
+  letter-spacing: -0.5px;
+}
+
+.text-title-3 {
+  font-size: 1rem;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 1.5rem;
+  letter-spacing: -0.5px;
+}
+
+.text-weight-regular,
+.heading-weight-regular {
+  font-weight: var(--font-weight-regular);
+}
+
+.text-weight-medium,
+.heading-weight-medium {
+  font-weight: var(--font-weight-medium);
+}
+
+.text-weight-semibold,
+.heading-weight-semibold {
+  font-weight: var(--font-weight-semibold);
+}
+
+.text-color-neutral-100,
+.heading-color-neutral-100 {
+  color: var(--neutral-100);
+}
+
+.text-color-neutral-200,
+.heading-color-neutral-200 {
+  color: var(--neutral-200);
+}
+
+.text-color-neutral-300,
+.heading-color-neutral-300 {
+  color: var(--neutral-300);
+}
+
+.text-color-neutral-400,
+.heading-color-neutral-400 {
+  color: var(--neutral-400);
+}
+
+.text-color-neutral-500,
+.heading-color-neutral-500 {
+  color: var(--neutral-500);
+}
+
+.text-color-neutral-600,
+.heading-color-neutral-600 {
+  color: var(--neutral-600);
+}
+
+.text-color-neutral-700,
+.heading-color-neutral-700 {
+  color: var(--neutral-700);
+}
+
+.text-color-neutral-800,
+.heading-color-neutral-800 {
+  color: var(--neutral-800);
+}
+
+.text-color-neutral-900,
+.heading-color-neutral-900 {
+  color: var(--neutral-900);
+}
+
+.text-color-primary,
+.heading-color-primary {
+  color: #000000;
+}

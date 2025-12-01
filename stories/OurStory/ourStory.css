@@ -1,0 +1,124 @@
+/* Our Story Section */
+.our-story-section {
+  padding: 7.75rem 0 7.5rem 0;
+  background-color: #000135;
+}
+
+.our-story-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  align-items: end;
+  min-height: 25rem;
+}
+
+.our-story-text {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  height: 100%;
+}
+
+.our-story-text-content {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.our-story-title {
+  color: #FFFFFF;
+  margin: 0;
+}
+
+.our-story-title-desktop {
+  display: block;
+}
+
+.our-story-title-mobile {
+  display: none;
+}
+
+.our-story-description {
+  color: rgba(255, 255, 255, 0.8);
+  margin: 0;
+  max-width: 31.25rem;
+}
+
+.our-story-description-desktop {
+  display: block;
+}
+
+.our-story-description-mobile {
+  display: none;
+}
+
+.our-story-image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.our-story-image-placeholder {
+  width: 100%;
+  aspect-ratio: 592/392;
+  background: var(--Navy-50, #F4F4F9);
+  border: 0.125rem solid var(--Navy-500, #3B3DBF);
+  border-radius: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.our-story-image-content {
+  object-fit: cover;
+  border-radius: 1rem;
+}
+
+/* Mobile Our Story */
+@media (max-width: 1023px) {
+  .our-story-section {
+    padding: 3.75rem 0 3.75rem 0;
+  }
+  
+  .our-story-content {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    min-height: auto;
+  }
+  
+  .our-story-text {
+    justify-content: center;
+    order: 1;
+    text-align: left;
+  }
+  
+  .our-story-image {
+    order: 2;
+  }
+  
+  .our-story-title-desktop {
+    display: none;
+  }
+  
+  .our-story-title-mobile {
+    display: block;
+  }
+
+  .our-story-description-desktop {
+    display: none;
+  }
+  
+  .our-story-description-mobile {
+    display: block;
+  }
+  
+  .our-story-description {
+    max-width: 100%;
+  }
+  
+  .our-story-image-placeholder {
+    width: 100%;
+    aspect-ratio: 592/392;
+  }
+} 
