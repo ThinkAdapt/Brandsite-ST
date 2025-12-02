@@ -66,6 +66,7 @@ export function HeroSection({
                   theme={button.theme}
                   size="large"
                   variant="text-only"
+                  target={button.href.startsWith('http') ? '_blank' : '_self'}
                   onClick={(e) => {
                     if (onButtonClick && (button.label === "Request Demo" || button.label === "Contact Us")) {
                       e.preventDefault();

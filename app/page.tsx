@@ -28,7 +28,7 @@ const mockData = {
     ],
     buttons: [
       { label: "Contact Us", url: "/us" },
-      { label: "Soprano Suit", url: "/soprano" },
+      { label: "Soprano Suit", url: "https://soprano-ai.vercel.app/overview" },
     ],
   },
   hero: {
@@ -42,7 +42,7 @@ const mockData = {
         theme: "primary" as const,
       },
       {
-        href: "/learn-more",
+        href: "https://soprano-ai.vercel.app/overview",
         label: "Go to Soprano Suit",
         theme: "secondary" as const,
       },

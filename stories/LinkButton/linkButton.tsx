@@ -39,6 +39,31 @@ export function LinkButton({
     ? (ariaLabel || (typeof label === 'string' ? label : undefined))
     : undefined;
 
+  const isExternal = href.startsWith('http://') || href.startsWith('https://');
+
+  if (isExternal) {
+    return (
+      <a
+        href={href}
+        className={baseClassName}
+        style={style}
+        target={target}
+        rel={target === '_blank' ? 'noopener noreferrer' : undefined}
+        aria-disabled={disabled}
+        aria-label={accessibleName}
+        onClick={onClick}
+      >
+        {variant === "icon-left" && icon && <span className="icon">{icon}</span>}
+
+        {variant !== "icon-only" && label}
+
+        {variant === "icon-right" && icon && <span className="icon">{icon}</span>}
+
+        {variant === "icon-only" && icon}
+      </a>
+    );
+  }
+
   return (
     <Link
       href={href}

@@ -85,7 +85,7 @@ export function StageNavbar({
                     key={index}
                     href={button.url}
                     label={button.label}
-                    target={button.target}
+                    target={button.url.startsWith('http') ? '_blank' : (button.target || '_self')}
                     color="navy"
                     theme={index === 0 ? "primary" : "secondary"}
                     size="small"
@@ -122,7 +122,7 @@ export function StageNavbar({
                       key={index}
                       href={button.url}
                       label={button.label}
-                      target={button.target}
+                      target={button.url.startsWith('http') ? '_blank' : (button.target || '_self')}
                       color="navy"
                       theme={index === 0 ? "primary" : "secondary"}
                       size="small"
