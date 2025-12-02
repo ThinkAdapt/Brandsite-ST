@@ -253,8 +253,7 @@ export default function ContactModal({
           theme="secondary"
           color="navy"
           icon={<TimesRegular width={24} height={24} />}
-          onClick={(e) => {
-            e.preventDefault();
+          onClick={() => {
             onClose();
           }}
         />

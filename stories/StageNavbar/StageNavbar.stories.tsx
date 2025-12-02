@@ -1,5 +1,5 @@
 import type { Meta, StoryObj } from "@storybook/react";
-import StageNavbar from "./StageNavbar";
+import { StageNavbar } from "./StageNavbar";
 import { useState } from "react";
 
 const meta: Meta<typeof StageNavbar> = {
